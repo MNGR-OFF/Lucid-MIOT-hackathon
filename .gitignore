@@ -1,0 +1,8 @@
+node_modules/
+data/
+.env
+.impeccable/questions/
+graphify-out/
+models/*
+!models/download.mjs
+!models/fix-voices.mjs

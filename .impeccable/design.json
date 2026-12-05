@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "title": "Design System: Lucid",
+  "extensions": {
+    "colorMeta": {
+      "zellige-green": { "role": "primary", "displayName": "Zellige Green", "canonical": "#1F4D3F", "tonalRamp": ["#16211C", "#0F2A22", "#173B30", "#1F4D3F", "#3E7A66", "#A9C7BA", "#D3E4DC", "#E3EEE8"] },
+      "blue-deep": { "role": "primary", "displayName": "Deep Zellige", "canonical": "#173B30" },
+      "blue-night": { "role": "primary", "displayName": "Night Zellige", "canonical": "#0F2A22" },
+      "blue-mist": { "role": "primary", "displayName": "Zellige Mist", "canonical": "#D3E4DC" },
+      "blue-wash": { "role": "primary", "displayName": "Zellige green Wash", "canonical": "#E3EEE8" },
+      "brass": { "role": "secondary", "displayName": "Brass", "canonical": "#C9A24A", "tonalRamp": ["#2E2408", "#4A3A0E", "#7A6022", "#A9852F", "#C9A24A", "#D6B25A", "#E6D3A0", "#F4EAD0"] },
+      "brass-hover": { "role": "secondary", "displayName": "Lemon Hover", "canonical": "#D6B25A" },
+      "brass-soft": { "role": "secondary", "displayName": "Agent Brass", "canonical": "#F4EAD0" },
+      "brass-ink": { "role": "secondary", "displayName": "Agent Brass Ink", "canonical": "#4A3A0E" },
+      "cactus-green": { "role": "tertiary", "displayName": "Cactus Green", "canonical": "#2F6B45", "tonalRamp": ["#10281A", "#1D4530", "#2F6B45", "#3F8A5B", "#6AAE83", "#A6D1B4", "#CFE5D6", "#E3EFE6"] },
+      "green-soft": { "role": "tertiary", "displayName": "Cactus Wash", "canonical": "#E3EFE6" },
+      "alert-red": { "role": "neutral", "displayName": "Alert Red", "canonical": "#B3261E" },
+      "red-soft": { "role": "neutral", "displayName": "Alert Wash", "canonical": "#FBE9E7" },
+      "amber-soft": { "role": "neutral", "displayName": "Amber Wash", "canonical": "#FFF1D6" },
+      "amber-ink": { "role": "neutral", "displayName": "Amber Ink", "canonical": "#7A4B00" },
+      "ink": { "role": "neutral", "displayName": "Garden Ink", "canonical": "#16211C" },
+      "muted-ink": { "role": "neutral", "displayName": "Muted Ink", "canonical": "#4F5F57" },
+      "line": { "role": "neutral", "displayName": "Line", "canonical": "#E2E0D6" },
+      "line-strong": { "role": "neutral", "displayName": "Line Strong", "canonical": "#CFCBBD" },
+      "ground": { "role": "neutral", "displayName": "Tinted Ground", "canonical": "#F5F2EA" },
+      "sheet": { "role": "neutral", "displayName": "White Sheet", "canonical": "#FFFFFF" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Page h1; 1.75rem under 760px." },
+      "headline": { "displayName": "Headline", "purpose": "h2, band titles, prices, KPI values." },
+      "title": { "displayName": "Title", "purpose": "h3, card names, sub-sections." },
+      "body": { "displayName": "Body", "purpose": "All running text, tabular numerals on." },
+      "label": { "displayName": "Label", "purpose": "Field captions, filter groups, tags, thread steps. Sentence case." },
+      "reference": { "displayName": "Reference", "purpose": "Booking and task codes (LUC-…, TCK-…)." }
+    },
+    "shadows": [
+      { "name": "sheet", "value": "0 1px 2px rgba(22,33,28,.06), 0 8px 24px -12px rgba(22,33,28,.18)", "purpose": "Cards, sheets, KPI tiles, data tables, toasts." },
+      { "name": "card-hover", "value": "0 2px 4px rgba(22,33,28,.06), 0 18px 32px -16px rgba(22,33,28,.28)", "purpose": "Result card hover, with a 2px lift." },
+      { "name": "searchbar-on-blue", "value": "0 10px 30px -16px rgba(10,8,60,.6)", "purpose": "White search bar on the blue band." },
+      { "name": "selected-ring", "value": "0 0 0 3px #E3EEE8", "purpose": "Selected room, focused field halo." },
+      { "name": "unseen-ring", "value": "0 0 0 2.5px #C9A24A, 0 6px 18px -8px rgba(169,133,47,.6)", "purpose": "Unseen staff task." }
+    ],
+    "motion": [
+      { "name": "ease", "value": "cubic-bezier(.16,1,.3,1)", "purpose": "The single easing curve." },
+      { "name": "state", "value": "150-200ms", "purpose": "Hover, focus, selection transitions." },
+      { "name": "thread-fill", "value": "600ms", "purpose": "Stay thread progress fill." },
+      { "name": "arrive", "value": "1.2s", "purpose": "Brass ring flash on a fresh ticket." },
+      { "name": "pulse", "value": "2s infinite", "purpose": "Halo on the current thread stop." },
+      { "name": "toast", "value": "350ms", "purpose": "Toast rise-in." },
+      { "name": "reduced-motion", "value": "0.01ms", "purpose": "All animation and transition collapse under prefers-reduced-motion." }
+    ],
+    "breakpoints": [
+      { "name": "tablet", "value": "1100px" },
+      { "name": "mobile", "value": "760px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Brass pill for the one next action on the view.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Confirm booking · 1,965 MAD</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; gap: 8px; border: 0; border-radius: 999px; padding: 11px 20px; font: 700 1rem/1.2 Figtree, system-ui, sans-serif; cursor: pointer; transition: background .18s, transform .18s cubic-bezier(.16,1,.3,1); } .ds-btn:active { transform: translateY(1px); } .ds-btn:focus-visible { outline: 3px solid #C9A24A; outline-offset: 2px; } .ds-btn-primary { background: #C9A24A; color: #16211C; } .ds-btn-primary:hover { background: #D6B25A; }"
+    },
+    {
+      "name": "Blue Button",
+      "kind": "button",
+      "refersTo": "button-blue",
+      "description": "Repeated per-item actions (View stay, Select, Marquer résolue).",
+      "html": "<button class=\"ds-btn-blue\">View stay</button>",
+      "css": ".ds-btn-blue { display: inline-flex; align-items: center; gap: 8px; border: 0; border-radius: 999px; padding: 11px 20px; font: 700 1rem/1.2 Figtree, system-ui, sans-serif; background: #1F4D3F; color: #fff; cursor: pointer; transition: background .18s; } .ds-btn-blue:hover { background: #173B30; } .ds-btn-blue:focus-visible { outline: 3px solid #C9A24A; outline-offset: 2px; }"
+    },
+    {
+      "name": "Filter Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Toggle filters; selected fills Zellige green.",
+      "html": "<span class=\"ds-chip\" aria-pressed=\"true\">All</span> <span class=\"ds-chip\">Riads</span>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; border: 1.5px solid #CFCBBD; background: #fff; color: #16211C; border-radius: 999px; padding: 6px 13px; font: 600 .92rem Figtree, system-ui, sans-serif; cursor: pointer; transition: border-color .15s, background .15s; } .ds-chip:hover { border-color: #1F4D3F; } .ds-chip[aria-pressed=\"true\"] { background: #1F4D3F; border-color: #1F4D3F; color: #fff; }"
+    },
+    {
+      "name": "Demo Tag",
+      "kind": "chip",
+      "refersTo": "tag-demo",
+      "description": "Labels synthetic data at the point of use.",
+      "html": "<span class=\"ds-tag\">Riad · Medina</span> <span class=\"ds-tag ds-tag-demo\">Demo data</span> <span class=\"ds-tag ds-tag-agent\">Créée par l'agent IA</span>",
+      "css": ".ds-tag { display: inline-flex; align-items: center; gap: 5px; font: 700 .78rem Figtree, system-ui, sans-serif; padding: 3px 9px; border-radius: 6px; background: #E3EEE8; color: #173B30; white-space: nowrap; } .ds-tag-demo { background: transparent; box-shadow: inset 0 0 0 1px #CFCBBD; color: #4F5F57; } .ds-tag-agent { background: #F4EAD0; color: #4A3A0E; }"
+    },
+    {
+      "name": "Search Bar",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Labeled cells in one white strip on the blue band, brass Search at the end.",
+      "html": "<div class=\"ds-band\"><div class=\"ds-search\"><label>Destination<b>Marrakech</b></label><label>Check-in<b>Thu 10 Dec</b></label><label>Guests<b>2</b></label><button>Search</button></div></div>",
+      "css": ".ds-band { background: #1F4D3F; padding: 20px; font-family: Figtree, system-ui, sans-serif; } .ds-search { display: grid; grid-template-columns: 1.6fr 1fr .7fr auto; background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 10px 30px -16px rgba(10,8,60,.6); } .ds-search label { display: block; padding: 12px 18px; border-right: 1px solid #E2E0D6; font-size: .8125rem; font-weight: 600; color: #4F5F57; } .ds-search label:hover, .ds-search label:focus-within { background: #E3EEE8; } .ds-search b { display: block; font-size: 1.05rem; font-weight: 700; color: #16211C; } .ds-search button { border: 0; background: #C9A24A; color: #16211C; font: 800 1.05rem Figtree, system-ui, sans-serif; padding: 0 34px; cursor: pointer; } .ds-search button:hover { background: #D6B25A; } .ds-search button:focus-visible { outline: 3px solid #16211C; outline-offset: -3px; }"
+    },
+    {
+      "name": "Top Bar",
+      "kind": "nav",
+      "refersTo": "",
+      "description": "Zellige green shell with area pill switch and right-side pills.",
+      "html": "<nav class=\"ds-top\"><b>Lucid</b><span class=\"ds-switch\"><a>Guide</a><a aria-current=\"true\">Hôtellerie</a></span><span class=\"ds-right\"><span class=\"ds-ai\">AI offline</span><a class=\"ds-stay\">My Stay · <b>LUC-B3M9TX</b></a></span></nav>",
+      "css": ".ds-top { background: #1F4D3F; color: #fff; height: 68px; display: flex; align-items: center; gap: 28px; padding: 0 28px; font-family: Figtree, system-ui, sans-serif; } .ds-top > b { font-size: 1.6rem; font-weight: 800; letter-spacing: -.03em; } .ds-switch { display: flex; background: #173B30; border-radius: 999px; padding: 4px; } .ds-switch a { color: #D3E4DC; padding: 7px 18px; border-radius: 999px; font-weight: 600; cursor: pointer; } .ds-switch a:hover { color: #fff; } .ds-switch a[aria-current=\"true\"] { background: #fff; color: #1F4D3F; } .ds-right { margin-left: auto; display: flex; gap: 10px; align-items: center; } .ds-ai { display: inline-flex; align-items: center; gap: 6px; font-size: .8125rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,.14); color: #D3E4DC; } .ds-ai::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: #B8933E; } .ds-stay { background: #C9A24A; color: #16211C; border-radius: 999px; padding: 8px 16px; font-weight: 700; cursor: pointer; } .ds-stay:hover { background: #D6B25A; } .ds-stay b { letter-spacing: .02em; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Staff Rail",
+      "kind": "nav",
+      "refersTo": "rail-link-active",
+      "description": "French staff workspace navigation on blue-night.",
+      "html": "<nav class=\"ds-rail\"><b>Lucid <small>équipe</small></b><a aria-current=\"page\">Tâches <span>2</span></a><a>Réservations</a><a>Incidents</a><a>Avis clients</a></nav>",
+      "css": ".ds-rail { width: 236px; background: #0F2A22; color: #fff; padding: 20px 14px; display: flex; flex-direction: column; gap: 4px; font-family: Figtree, system-ui, sans-serif; } .ds-rail > b { font-size: 1.4rem; font-weight: 800; padding: 4px 10px 12px; } .ds-rail small { font-size: .8125rem; font-weight: 600; color: #D3E4DC; } .ds-rail a { display: flex; align-items: center; color: #D3E4DC; padding: 10px 12px; border-radius: 10px; font-weight: 600; cursor: pointer; } .ds-rail a:hover { background: rgba(255,255,255,.08); color: #fff; } .ds-rail a[aria-current=\"page\"] { background: #1F4D3F; color: #fff; } .ds-rail a span { margin-left: auto; background: #C9A24A; color: #16211C; font-size: .75rem; font-weight: 800; border-radius: 999px; padding: 1px 8px; }"
+    },
+    {
+      "name": "Result Card",
+      "kind": "card",
+      "refersTo": "sheet",
+      "description": "Photo, body with agent match line, price column.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-ph\"><span>Matches your request</span></div><div class=\"ds-bd\"><span class=\"ds-t\">Riad · Kasbah</span><h3>Riad Dar Mimosa</h3><p class=\"ds-why\"><b>Why it matches:</b> breakfast and under 900 MAD.</p></div><div class=\"ds-pr\"><b>667 MAD</b><small>per night</small></div></article>",
+      "css": ".ds-card { display: grid; grid-template-columns: 160px 1fr 140px; background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 1px 2px rgba(22,33,28,.06), 0 8px 24px -12px rgba(22,33,28,.18); font-family: Figtree, system-ui, sans-serif; color: #16211C; transition: transform .2s cubic-bezier(.16,1,.3,1), box-shadow .2s; } .ds-card:hover { transform: translateY(-2px); box-shadow: 0 2px 4px rgba(22,33,28,.06), 0 18px 32px -16px rgba(22,33,28,.28); } .ds-ph { position: relative; background: #E3EEE8; min-height: 150px; } .ds-ph span { position: absolute; top: 12px; left: 12px; background: #C9A24A; font-weight: 800; font-size: .8rem; padding: 5px 10px; border-radius: 999px; } .ds-bd { padding: 18px 22px; display: grid; gap: 8px; align-content: start; } .ds-bd h3 { margin: 0; font-size: 1.3rem; font-weight: 700; } .ds-t { justify-self: start; font-size: .78rem; font-weight: 700; padding: 3px 9px; border-radius: 6px; background: #E3EEE8; color: #173B30; } .ds-why { margin: 0; background: #F4EAD0; color: #4A3A0E; border-radius: 9px; padding: 9px 12px; font-size: .92rem; } .ds-why b { color: #16211C; } .ds-pr { padding: 18px; border-left: 1px solid #E2E0D6; text-align: right; } .ds-pr b { display: block; font-size: 1.75rem; font-weight: 800; letter-spacing: -.02em; font-variant-numeric: tabular-nums; } .ds-pr small { color: #4F5F57; font-size: .8125rem; }"
+    },
+    {
+      "name": "Stay Thread",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Signature: request status as a garden path, shared by My Stay and staff.",
+      "html": "<ol class=\"ds-thread\"><span class=\"ds-fill\"></span><li class=\"done\"><i>✓</i>Received</li><li class=\"done\"><i>✓</i>Acknowledged</li><li class=\"now\"><i></i>In progress</li><li><i></i>Resolved</li></ol>",
+      "css": ".ds-thread { display: grid; grid-template-columns: repeat(4, 1fr); position: relative; margin: 14px 0 4px; padding: 0; font-family: Figtree, system-ui, sans-serif; } .ds-thread::before { content: ''; position: absolute; left: 12.5%; right: 12.5%; top: 10px; height: 3px; background: #CFCBBD; border-radius: 3px; } .ds-fill { position: absolute; left: 12.5%; top: 10px; height: 3px; width: 50%; background: #2F6B45; border-radius: 3px; transition: width .6s cubic-bezier(.16,1,.3,1); } .ds-thread li { list-style: none; text-align: center; position: relative; font-size: .78rem; font-weight: 700; color: #4F5F57; display: grid; justify-items: center; gap: 6px; } .ds-thread li i { width: 23px; height: 23px; border-radius: 50%; background: #fff; border: 3px solid #CFCBBD; display: grid; place-items: center; z-index: 1; font-style: normal; font-size: 11px; color: transparent; } .ds-thread li.done i { background: #2F6B45; border-color: #2F6B45; color: #fff; } .ds-thread li.now { color: #16211C; } .ds-thread li.now i { background: #C9A24A; border-color: #C9A24A; box-shadow: 0 0 0 5px rgba(244,196,48,.3); animation: ds-pulse 2s cubic-bezier(.16,1,.3,1) infinite; } @keyframes ds-pulse { 50% { box-shadow: 0 0 0 9px rgba(244,196,48,0); } } @media (prefers-reduced-motion: reduce) { .ds-thread li.now i { animation: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Zellige Garden",
+    "overview": "A working travel app painted in the zellige's green, brass and stone. Zellige green owns the shell as a whole colour field: the top bar, the search band and page-header bands, the staff rail. Brass marks the one active thing. Cactus green confirms. Everything else is a blue-tinted neutral; there are no greys.\n\nDensity is operational, not editorial: one family (Figtree), tabular numerals everywhere, reference codes (LUC-…, TCK-…) shown on every artifact. Photos are the only saturated imagery on browse screens. The guest side is English-first and multilingual; the staff workspace is French and shares the same records and the same status component.",
+    "keyCharacteristics": [
+      "Blue colour-field shell, tinted ground, white sheets: two plies only.",
+      "Solid brass means \"this is the active thing / your next action\"; soft brass means \"the agent said this\".",
+      "One family, weight-driven hierarchy, tabular numerals globally.",
+      "Every synthetic value is labeled as demo, sample, simulated or illustrative where it appears."
+    ],
+    "rules": [
+      { "name": "The Brass-For-One-Job Rule", "body": "Solid brass marks the active thing: the current step, the next action, a new item, an agent match. Everything secondary beside it is white, blue or quiet. The Ask button on the band is white with blue-deep text; the AI-offline chip in the top bar is blue-mist text with an amber dot. Agent-authored content uses brass-soft, never solid brass.", "section": "colors" },
+      { "name": "The No-Grey Rule", "body": "Every neutral is tinted from the blue (ground, line, muted ink). Do not introduce neutral greys.", "section": "colors" },
+      { "name": "The Green-Means-Done Rule", "body": "Green appears only for confirmed, resolved or within-range states.", "section": "colors" },
+      { "name": "The Reference Code Rule", "body": "Booking and task references render in the reference style (700, +0.02em, tabular) wherever they appear: My Stay pill, task cards, confirmation (2.1rem/800 when hero-sized).", "section": "typography" },
+      { "name": "The Formatted Value Rule", "body": "Dates read as \"Thu 10 Dec\" (en-GB, weekday short), including inside date inputs, where a formatted label overlays the native control. Money reads \"1,965 MAD\" with a no-break space before the currency.", "section": "typography" },
+      { "name": "The Two-Ply Rule", "body": "A surface is either ground or white sheet. Nested containers inside a sheet use ground-coloured insets (ticket updates, action lines, pay box) or a 1–1.5px line, never a second shadowed layer.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do paint the shell (top bar, title/search band, staff rail) as a solid blue field and put content on ground and white sheets.",
+      "Do give each view one solid-brass active element and keep neighbours white, blue or quiet.",
+      "Do use brass-soft for anything the agent authored or matched, and pair it with the agent's reason.",
+      "Do render status with the stay thread on both guest and staff sides.",
+      "Do show reference codes and money in tabular numerals, dates as \"Thu 10 Dec\", money as \"1,965 MAD\".",
+      "Do label every synthetic value with a demo tag, illustrative tag, simulation notice or source line where it appears."
+    ],
+    "donts": [
+      "Don't introduce neutral greys; tint from the blue.",
+      "Don't use solid brass for secondary actions, status chips or decoration.",
+      "Don't stack a shadowed card inside a shadowed sheet; inset with ground or a hairline instead.",
+      "Don't use green for anything that is not confirmed, resolved or in range.",
+      "Don't add a second type family for display."
+    ]
+  }
+}

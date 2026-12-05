@@ -1,0 +1,20 @@
+{
+  "name": "lucid",
+  "version": "1.0.0",
+  "description": "Lucid hospitality app — Codex AI Hackathon prototype",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "reset": "node server/reset.js",
+    "test": "node --test test/*.test.js",
+    "models": "node models/download.mjs",
+    "i18n": "node server/build-i18n.mjs"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "@openai/agents": "^0.23.1",
+    "zod": "^4.6.7"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "cascadia mono",
+        "createdAt": "2026-12-03T10:33:11.992Z",
+        "reason": "Claude triage: DESIGN.md line 177 documents ui-monospace (Cascadia Mono, Consolas) for agent tool-call traces only"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "public/**"
+        ],
+        "createdAt": "2026-12-03T21:35:13.455Z"
+      }
+    ]
+  }
+}

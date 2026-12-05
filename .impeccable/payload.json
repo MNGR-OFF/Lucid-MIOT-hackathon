@@ -1,0 +1,98 @@
+{
+  "title": "Choose Lucid's visual world",
+  "question": "The roll assigned Majorelle Garden. Keep it, take an alternate, or re-roll.",
+  "options": [
+    {
+      "id": "assigned", "kind": "assigned", "label": "Majorelle Garden", "kicker": "THE ROLL",
+      "lineage": "Jardin Majorelle, Marrakech: painted cobalt-violet walls, lemon-yellow pots, cactus green",
+      "thesis": "A working app painted in the garden's three inks: Majorelle blue owns the shell, yellow marks only what needs you now.",
+      "palette": ["#4B3FD0", "#F4C430", "#2F6B45", "#F4F3FB", "#15163A"],
+      "materials": ["flat lime-wash colour fields", "photography carries the city"],
+      "viewport": "Majorelle-blue top bar with Guide / Hôtellerie switch and My Stay; search bar over results; one property card with a yellow 'matches your request' line from the agent.",
+      "risk": "Majorelle blue is a known Marrakech postcard colour; it reads as cliché if spread thinly as an accent instead of owning whole regions.",
+      "raised": [
+        {"from": "challenger-orienteering", "raise": "Yellow is reserved for one job: the active thing (current step, new task, agent match). Never decoration."},
+        {"from": "challenger-ikeda", "raise": "No neutral greys anywhere; every neutral is tinted from Majorelle blue."},
+        {"from": "challenger-saville", "raise": "Every artifact carries a visible reference code (LUC-4F2K, TCK-0012), set in tabular numerals."},
+        {"from": "challenger-acetate", "raise": "Exactly two surface plies: ground and sheet. Rank comes from colour field, not stacked shadows."},
+        {"from": "challenger-streaming", "raise": "On browse screens, property photos are the only saturated imagery; chrome recedes to the shell."}
+      ],
+      "html": ".impeccable/mocks/decision/assigned.html"
+    },
+    {
+      "id": "model-pick", "kind": "pick", "label": "Bilingual Enamel Plates", "kicker": "IMPECCABLE’S PICK",
+      "lineage": "Moroccan enamel street and door plaques, Arabic over French",
+      "thesis": "Every status is a two-line plate: the guest's language above, the staff's below.",
+      "palette": ["#1D3E8A", "#FFFFFF", "#F4F1EA", "#C8102E", "#1B1B1B"],
+      "materials": ["vitreous enamel", "lime plaster"],
+      "viewport": "Plaster ground, cobalt plate header; each request row is a plaque with English over French.",
+      "risk": "The plaque motif can become a costume if every container is a plate; also the most obvious reading of a translation product."
+    },
+    {
+      "id": "challenger-airport", "kind": "challenger", "catalogId": "wayfinding-cartography-signage-terminal-yellow-wayfinding",
+      "label": "Terminal Yellow Wayfinding", "verdict": "competitive",
+      "lineage": "international airport sign bands",
+      "thesis": "The traveler's next decision, always on one yellow band.",
+      "palette": ["#FFD200", "#111111", "#FFFFFF", "#2B2B2B"],
+      "materials": ["sign panels", "pictograms"],
+      "viewport": "Yellow band header showing the next step of the trip; results below on white.",
+      "case": "Travelers identify instantly; loses on staff clarity, where a yellow shell reads as alarm.",
+      "risk": "Generic travel-tech; no Marrakech in it.",
+      "html": ".impeccable/mocks/decision/challenger-airport.html",
+      "hero": "https://impeccable.style/worlds/cards/wayfinding-cartography-signage-terminal-yellow-wayfinding-hero.webp"
+    },
+    {
+      "id": "challenger-orienteering", "kind": "challenger", "catalogId": "notation-diagram-systems-orienteering-map",
+      "label": "Orienteering Map", "verdict": "competitive",
+      "lineage": "ISOM orienteering maps",
+      "thesis": "The stay as a course: booking, arrival, request, resolved, each a purple control.",
+      "palette": ["#FFFFFF", "#F6E05E", "#8A5A2B", "#3B82C4", "#A3238E"],
+      "materials": ["contour texture", "course overprint"],
+      "viewport": "Map-white ground, purple course line linking the stay's steps down the left.",
+      "case": "Strong for Guide navigation; weaker identification on booking and staff screens.",
+      "risk": "Contour texture fights dense tables.",
+      "html": ".impeccable/mocks/decision/challenger-orienteering.html",
+      "hero": "https://impeccable.style/worlds/cards/notation-diagram-systems-orienteering-map-hero.webp"
+    },
+    {
+      "id": "challenger-ikeda", "kind": "challenger", "catalogId": "ikeda-datamatics", "label": "Datamatics", "verdict": "declined",
+      "lineage": "black-white data fields", "thesis": "Hospitality as a barcode field.",
+      "palette": ["#000000", "#FFFFFF"], "materials": ["hairline bars", "monospace numerals"],
+      "viewport": "Strobing bar field.", "risk": "Hostile to travelers.",
+      "case": "Loses both axes.", "kept": "Total palette commitment: no grey neutrals."
+    },
+    {
+      "id": "challenger-streaming", "kind": "challenger", "catalogId": "pop-culture-shelf-streaming-title-card-wall", "label": "Title Card Wall", "verdict": "declined",
+      "lineage": "streaming catalog rows", "thesis": "Properties as poster rails.",
+      "palette": ["#141414", "#E50914", "#FFFFFF"], "materials": ["poster tiles"],
+      "viewport": "Horizontal rails of property tiles.", "risk": "Hides price and filters.",
+      "case": "Loses both axes for booking.", "kept": "Imagery is the only saturated colour on browse."
+    },
+    {
+      "id": "challenger-acetate", "kind": "challenger", "catalogId": "rw-manual-acetate-tab-board", "label": "Acetate Manual", "verdict": "declined",
+      "lineage": "boxed-software manuals", "thesis": "Sections as tabbed boards.",
+      "palette": ["#E8762B", "#F2C200", "#F7F7F2"], "materials": ["acetate leaves"],
+      "viewport": "Tab rail down the edge.", "risk": "Reads as a manual, not a stay.",
+      "case": "Loses both axes.", "kept": "Strict ply hierarchy: two surfaces only."
+    },
+    {
+      "id": "challenger-saville", "kind": "challenger", "catalogId": "brand-identity-canon-saville-catalog-sleeve", "label": "Catalog Sleeve", "verdict": "declined",
+      "lineage": "Factory Records numbering", "thesis": "Every artifact a catalogue number.",
+      "palette": ["#111111", "#FFFFFF", "#E03C31"], "materials": ["matte black"],
+      "viewport": "Black field with codes.", "risk": "Codes instead of words fails travelers.",
+      "case": "Loses both axes.", "kept": "Every reservation, ticket and task carries a visible reference code."
+    }
+  ],
+  "reroll": {"registers": ["safer", "bolder"]},
+  "canon": true,
+  "canonCard": {
+    "kind": "canon", "label": "The category standard",
+    "thesis": "A booking-site layout executed cleanly: white, navy, one blue.",
+    "palette": ["#FFFFFF", "#111827", "#2563EB"],
+    "materials": ["clean grid", "property photography"],
+    "viewport": "Search bar hero, filter sidebar, result list.",
+    "risk": "Indistinguishable from every booking site.",
+    "html": ".impeccable/mocks/decision/canon.html"
+  },
+  "steer": true
+}
